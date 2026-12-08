@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    font-family: "PT Sans", sans-serif;
+    font-size: 24px;
+}
+nav a{
+    color: black;
+    text-decoration: none;
+    font-size: 36px;
+}
+
+nav{
+    display: flex;
+    justify-content: end;
+    gap: 42px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 69px 96px
+}
+
+header img{
+    width: 316px;
+}
+h1{
+    font-family: "PT Serif", serif;
+    font-weight: 400;
+    font-size: 144px;
+    line-height: 144px;
+    margin-bottom: 0px;
+}
+
+.cartinki{
+    display: flex;
+    
+}
+
+.cover{
+    display: flex;
+    justify-content: space-between;
+    padding: 69px 96px;
+}
+
+.cartochki{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 130px;
+    gap: 5%;
+    background-color: #E9ADC89E;
+}
+
+.cartochki img{
+    width: 100%;
+}
+
+.cartochki article{
+    width: 20%;
+}
+
+.leviy{
+    width: 30vw;
+    display: flex;
+    flex-direction: column;
+}
+
+.leviy a{
+    color: white;
+    text-decoration: none;
+    font-size: 36px;
+    padding: 32.5px 54.5px;
+    background-color: black;
+    margin-top: 231px;
+    width: fit-content;
+}
+
+.naprav{
+    font-size: 96px;
+    padding: 63px;
+}
